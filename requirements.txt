@@ -1,0 +1,5 @@
+fastapi
+uvicorn
+langchain
+boto3
+opensearch-py
